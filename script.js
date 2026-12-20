@@ -57,6 +57,30 @@ const translations = {
     "yt.v3d": "L'histoire du prophète Noé et le Déluge.",
     "yt.shorts": "Shorts",
     "yt.subscribe": "S'abonner à la chaîne",
+    "yt.libEyebrow": "Bibliothèque",
+    "yt.libTitle": "À regarder sur le site",
+    "yt.libSub": "Documentaires et méditations à voir directement ici, sans quitter la page.",
+    "yt.shortEyebrow": "Formats courts",
+    "yt.shortTitle": "Récits en un verset",
+    "yt.shortSub": "Deux histoires et versets à découvrir en moins d'une minute.",
+    "yt.chanEyebrow": "Sur la chaîne",
+    "yt.chanTitle": "Aussi sur YouTube",
+    "yt.chanSub": "Les autres récits et Shorts publiés sur la chaîne Hikma.",
+    "vid.existes.tag": "Foi & Méditation",
+    "vid.existes.title": "Avant même que tu existes, Allah savait pourquoi",
+    "vid.existes.desc": "Un hadith qudsi bouleversant : avant ta naissance, Allah savait déjà tout de toi. Une méditation en images sur Sa science infinie et Sa miséricorde.",
+    "vid.nahl.tag": "Coran & Science",
+    "vid.nahl.title": "Sourate An-Nahl : ce que la science a mis 1400 ans à découvrir",
+    "vid.nahl.desc": "L'abeille, le miel, les couleurs variées et les chemins de ton Seigneur : un voyage fascinant dans la Sourate An-Nahl (16:68-69), éclairé par les découvertes scientifiques.",
+    "vid.ashsharh.tag": "Coran",
+    "vid.ashsharh.title": "Et si la facilité était déjà là ?",
+    "vid.ashsharh.sub": "Sourate Ash-Sharh · 94:5-6",
+    "vid.ashsharh.desc": "« À côté de la difficulté est, certes, une facilité. » Une invitation à reconnaître la promesse d'Allah au cœur même de l'épreuve (Sourate Ash-Sharh, 94:5-6).",
+    "vid.arrad.tag": "Coran",
+    "vid.arrad.title": "Et si le cœur trouvait le repos ?",
+    "vid.arrad.sub": "Sourate Ar-Ra'd · 13:28",
+    "vid.arrad.desc": "« N'est-ce point par l'évocation d'Allah que les cœurs se tranquillisent ? » Un verset, une promesse, une respiration (Sourate Ar-Ra'd, 13:28).",
+    "modal.close": "Fermer la vidéo",
     "pub.eyebrow": "Dernières publications",
     "pub.title": "Actualités & Méditations",
     "pub.sub": "Retrouve mes dernières publications sur Facebook et YouTube.",
@@ -136,6 +160,30 @@ const translations = {
     "yt.v3d": "The story of the prophet Noah and the Flood.",
     "yt.shorts": "Shorts",
     "yt.subscribe": "Subscribe to the channel",
+    "yt.libEyebrow": "Library",
+    "yt.libTitle": "Watch on the site",
+    "yt.libSub": "Documentaries and meditations to watch right here, without leaving the page.",
+    "yt.shortEyebrow": "Short formats",
+    "yt.shortTitle": "Stories in a single verse",
+    "yt.shortSub": "Two stories and verses to discover in under a minute.",
+    "yt.chanEyebrow": "On the channel",
+    "yt.chanTitle": "Also on YouTube",
+    "yt.chanSub": "More stories and Shorts published on the Hikma channel.",
+    "vid.existes.tag": "Faith & Meditation",
+    "vid.existes.title": "Before you even existed, Allah knew why",
+    "vid.existes.desc": "A moving hadith qudsi: before you were born, Allah already knew everything about you. A visual meditation on His infinite knowledge and His mercy.",
+    "vid.nahl.tag": "Quran & Science",
+    "vid.nahl.title": "Surah An-Nahl: what science took 1,400 years to discover",
+    "vid.nahl.desc": "The bee, honey, varied colours and the paths of your Lord: a fascinating journey through Surah An-Nahl (16:68-69), illuminated by scientific discoveries.",
+    "vid.ashsharh.tag": "Quran",
+    "vid.ashsharh.title": "What if ease was already there?",
+    "vid.ashsharh.sub": "Surah Ash-Sharh · 94:5-6",
+    "vid.ashsharh.desc": "\"Indeed, with hardship comes ease.\" An invitation to recognise Allah's promise at the very heart of the trial (Surah Ash-Sharh, 94:5-6).",
+    "vid.arrad.tag": "Quran",
+    "vid.arrad.title": "What if the heart found rest?",
+    "vid.arrad.sub": "Surah Ar-Ra'd · 13:28",
+    "vid.arrad.desc": "\"Surely in the remembrance of Allah do hearts find rest.\" A verse, a promise, a breath (Surah Ar-Ra'd, 13:28).",
+    "modal.close": "Close video",
     "pub.eyebrow": "Latest publications",
     "pub.title": "News & Meditations",
     "pub.sub": "Check out my latest posts on Facebook and YouTube.",
@@ -170,6 +218,10 @@ function applyLang(lang) {
     const key = el.getAttribute('data-i18n');
     if (dict[key] !== undefined) el.textContent = dict[key];
   });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+    const key = el.getAttribute('data-i18n-aria');
+    if (dict[key] !== undefined) el.setAttribute('aria-label', dict[key]);
+  });
   const flag = document.querySelector('.lang-flag');
   if (flag) flag.textContent = lang === 'fr' ? 'EN' : 'FR';
   const toggle = document.getElementById('langToggle');
@@ -196,7 +248,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
   }
 
-  const revealEls = document.querySelectorAll('.section, .hero-copy, .hero-visual, .course-card, .yt-card, .info-card, .contact-item, .short-card');
+  const revealEls = document.querySelectorAll('.section, .hero-copy, .hero-visual, .course-card, .yt-card, .info-card, .contact-item, .short-card, .video-card, .episode-card');
   revealEls.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => {
@@ -207,6 +259,86 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }, { threshold: 0.12 });
   revealEls.forEach(el => io.observe(el));
+
+  // Lecteur vidéo (modale)
+  const videoModal = document.getElementById('videoModal');
+  const videoModalPanel = document.getElementById('videoModalPanel');
+  const videoPlayer = document.getElementById('videoPlayer');
+  const videoModalTitle = document.getElementById('videoModalTitle');
+  const videoModalDesc = document.getElementById('videoModalDesc');
+  if (videoModal && videoModalPanel && videoPlayer) {
+    let lastVideoTrigger = null;
+
+    const openVideoModal = (card) => {
+      const src = card.getAttribute('data-video');
+      if (!src) return;
+      lastVideoTrigger = card;
+      const isPortrait = card.getAttribute('data-format') === 'portrait';
+      videoModalPanel.classList.toggle('portrait', isPortrait);
+      const titleKey = card.getAttribute('data-title-key');
+      const descKey = card.getAttribute('data-desc-key');
+      if (titleKey) {
+        videoModalTitle.setAttribute('data-i18n', titleKey);
+        videoModalTitle.textContent = translations[currentLang][titleKey] || '';
+      }
+      if (descKey) {
+        videoModalDesc.setAttribute('data-i18n', descKey);
+        videoModalDesc.textContent = translations[currentLang][descKey] || '';
+      }
+      const poster = card.getAttribute('data-poster');
+      if (poster) videoPlayer.setAttribute('poster', poster); else videoPlayer.removeAttribute('poster');
+      videoPlayer.setAttribute('aria-label', videoModalTitle.textContent || '');
+      videoPlayer.src = src;
+      videoModal.hidden = false;
+      document.body.classList.add('modal-open');
+      const closeBtn = videoModal.querySelector('.video-modal-close');
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      const playPromise = videoPlayer.play();
+      if (playPromise && typeof playPromise.catch === 'function') playPromise.catch(() => {});
+    };
+
+    const closeVideoModal = () => {
+      if (videoModal.hidden) return;
+      videoPlayer.pause();
+      videoPlayer.removeAttribute('src');
+      videoPlayer.removeAttribute('poster');
+      videoPlayer.load();
+      videoModal.hidden = true;
+      document.body.classList.remove('modal-open');
+      videoModalTitle.removeAttribute('data-i18n');
+      videoModalDesc.removeAttribute('data-i18n');
+      videoModalTitle.textContent = '';
+      videoModalDesc.textContent = '';
+      if (lastVideoTrigger) lastVideoTrigger.focus({ preventScroll: true });
+      lastVideoTrigger = null;
+    };
+
+    document.querySelectorAll('.video-card, .episode-card').forEach(card => {
+      card.addEventListener('click', () => openVideoModal(card));
+    });
+    videoModal.querySelectorAll('[data-close-modal]').forEach(el => {
+      el.addEventListener('click', closeVideoModal);
+    });
+    document.addEventListener('keydown', (e) => {
+      if (videoModal.hidden) return;
+      if (e.key === 'Escape') {
+        closeVideoModal();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const focusables = [videoModal.querySelector('.video-modal-close'), videoPlayer].filter(Boolean);
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
+  }
 
   const form = document.getElementById('contactForm');
   const note = document.getElementById('formNote');

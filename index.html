@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261220" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Hikma — Histoire, savoir & sagesse" />
@@ -130,8 +130,8 @@
             </a>
           </div>
           <div class="hero-stats">
-            <div class="stat"><span class="stat-num">5</span><span class="stat-label" data-i18n="hero.stat1">Vidéos</span></div>
-            <div class="stat"><span class="stat-num">2</span><span class="stat-label" data-i18n="hero.stat2">Shorts</span></div>
+            <div class="stat"><span class="stat-num">6</span><span class="stat-label" data-i18n="hero.stat1">Vidéos</span></div>
+            <div class="stat"><span class="stat-num">4</span><span class="stat-label" data-i18n="hero.stat2">Shorts</span></div>
             <div class="stat"><span class="stat-num">2013</span><span class="stat-label" data-i18n="hero.stat3">Depuis</span></div>
           </div>
         </div>
@@ -282,64 +282,154 @@
             </div>
           </div>
         </div>
-        <div class="yt-grid">
-          <a class="yt-card" href="https://www.youtube.com/@fasonumerik8870" target="_blank" rel="noopener">
-            <div class="yt-thumb" style="background-image:url('assets/hikma-sourate-an-nahl-thumbnail.png');background-size:cover;background-position:center;">
-              <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-              <span class="yt-tag">Science & Coran</span>
+        <!-- Bibliothèque locale -->
+        <div class="lib-block">
+          <div class="lib-head">
+            <div>
+              <span class="eyebrow" data-i18n="yt.libEyebrow">Bibliothèque</span>
+              <h3 class="lib-title" data-i18n="yt.libTitle">À regarder sur le site</h3>
             </div>
-            <div class="yt-meta">
-              <h4>Sourate An-Nahl : ce que la science a mis 1400 ans à découvrir</h4>
-              <p>Les miracles scientifiques de la Sourate An-Nahl décryptés.</p>
-            </div>
-          </a>
-          <a class="yt-card" href="https://www.youtube.com/watch?v=HYlzDSZMQN8" target="_blank" rel="noopener">
-            <div class="yt-thumb" style="background-image:url('https://i1.ytimg.com/vi/HYlzDSZMQN8/hqdefault.jpg');background-size:cover;background-position:center;">
-              <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-              <span class="yt-tag">Histoire</span>
-            </div>
-            <div class="yt-meta">
-              <h4>Histoires de Proverbes : Ruses, Vengeances et Paroles Éternelles</h4>
-              <p data-i18n="yt.v1d">Découvrez l'origine fascinante de plusieurs proverbes arabes.</p>
-            </div>
-          </a>
-          <a class="yt-card" href="https://www.youtube.com/watch?v=KuZqFIQKyZ8" target="_blank" rel="noopener">
-            <div class="yt-thumb thumb-2" style="background-image:url('https://i4.ytimg.com/vi/KuZqFIQKyZ8/hqdefault.jpg');background-size:cover;background-position:center;">
-              <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-              <span class="yt-tag">Chronique</span>
-            </div>
-            <div class="yt-meta">
-              <h4>The Chronicle of Tabari: From Solomon's Magic to the Fall of Empires</h4>
-              <p data-i18n="yt.v2d">De Salomon à la chute des empires sassanides.</p>
-            </div>
-          </a>
-          <a class="yt-card" href="https://www.youtube.com/watch?v=6jwrnQIm0vI" target="_blank" rel="noopener">
-            <div class="yt-thumb thumb-3" style="background-image:url('https://i3.ytimg.com/vi/6jwrnQIm0vI/hqdefault.jpg');background-size:cover;background-position:center;">
-              <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
-              <span class="yt-tag">Prophète</span>
-            </div>
-            <div class="yt-meta">
-              <h4>Serie TAKWAA : le Prophète NOUH (PSL)</h4>
-              <p data-i18n="yt.v3d">L'histoire du prophète Noé et le Déluge.</p>
-            </div>
-          </a>
+            <p class="lib-sub" data-i18n="yt.libSub">Documentaires et méditations à voir directement ici, sans quitter la page.</p>
+          </div>
+          <div class="lib-grid">
+            <button type="button" class="video-card"
+              data-video="assets/hikma-avant-existes-video.mp4"
+              data-format="landscape"
+              data-title-key="vid.existes.title"
+              data-desc-key="vid.existes.desc"
+              data-duration="22:43">
+              <span class="video-thumb" style="background-image:url('assets/hikma-avant-existes-thumbnail.png');">
+                <span class="video-tag" data-i18n="vid.existes.tag">Foi &amp; Méditation</span>
+                <span class="video-duration">22:43</span>
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="video-meta">
+                <span class="video-title" data-i18n="vid.existes.title">Avant même que tu existes, Allah savait pourquoi</span>
+                <span class="video-desc" data-i18n="vid.existes.desc">Un hadith qudsi bouleversant : avant ta naissance, Allah savait déjà tout de toi. Une méditation en images sur Sa science infinie et Sa miséricorde.</span>
+              </span>
+            </button>
+            <button type="button" class="video-card"
+              data-video="assets/hikma-an-nahl-video.mp4"
+              data-format="landscape"
+              data-title-key="vid.nahl.title"
+              data-desc-key="vid.nahl.desc"
+              data-duration="16:13">
+              <span class="video-thumb" style="background-image:url('assets/hikma-sourate-an-nahl-thumbnail.png');">
+                <span class="video-tag" data-i18n="vid.nahl.tag">Coran &amp; Science</span>
+                <span class="video-duration">16:13</span>
+                <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="video-meta">
+                <span class="video-title" data-i18n="vid.nahl.title">Sourate An-Nahl : ce que la science a mis 1400 ans à découvrir</span>
+                <span class="video-desc" data-i18n="vid.nahl.desc">L'abeille, le miel, les couleurs variées et les chemins de ton Seigneur : un voyage fascinant dans la Sourate An-Nahl (16:68-69), éclairé par les découvertes scientifiques.</span>
+              </span>
+            </button>
+          </div>
         </div>
 
-        <div class="shorts-row">
-          <h3 class="shorts-title" data-i18n="yt.shorts">Shorts</h3>
-          <div class="shorts-grid">
-            <a class="short-card" href="https://www.youtube.com/shorts/qXpOFTuk8u0" target="_blank" rel="noopener">
-              <div class="short-thumb" style="background-image:url('https://i2.ytimg.com/vi/qXpOFTuk8u0/hqdefault.jpg');background-size:cover;background-position:center;">
-                <div class="yt-play small"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+        <!-- Épisodes courts -->
+        <div class="lib-block episodes-block">
+          <div class="lib-head">
+            <div>
+              <span class="eyebrow" data-i18n="yt.shortEyebrow">Formats courts</span>
+              <h3 class="lib-title" data-i18n="yt.shortTitle">Récits en un verset</h3>
+            </div>
+            <p class="lib-sub" data-i18n="yt.shortSub">Deux histoires et versets à découvrir en moins d'une minute.</p>
+          </div>
+          <div class="episodes-grid">
+            <button type="button" class="episode-card"
+              data-video="assets/hikma-short-ash-sharh.mp4"
+              data-format="portrait"
+              data-title-key="vid.ashsharh.title"
+              data-desc-key="vid.ashsharh.desc"
+              data-duration="0:41">
+              <span class="episode-thumb" style="background-image:url('assets/hikma-short-ash-sharh-thumb.jpg');">
+                <span class="episode-tag" data-i18n="vid.ashsharh.tag">Coran</span>
+                <span class="episode-duration">0:41</span>
+                <span class="video-play small" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="episode-meta">
+                <span class="episode-title" data-i18n="vid.ashsharh.title">Et si la facilité était déjà là ?</span>
+                <span class="episode-sub" data-i18n="vid.ashsharh.sub">Sourate Ash-Sharh · 94:5-6</span>
+              </span>
+            </button>
+            <button type="button" class="episode-card"
+              data-video="assets/hikma-short-ar-rad.mp4"
+              data-format="portrait"
+              data-title-key="vid.arrad.title"
+              data-desc-key="vid.arrad.desc"
+              data-duration="0:37">
+              <span class="episode-thumb" style="background-image:url('assets/hikma-short-ar-rad-thumb.jpg');">
+                <span class="episode-tag" data-i18n="vid.arrad.tag">Coran</span>
+                <span class="episode-duration">0:37</span>
+                <span class="video-play small" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+              </span>
+              <span class="episode-meta">
+                <span class="episode-title" data-i18n="vid.arrad.title">Et si le cœur trouvait le repos ?</span>
+                <span class="episode-sub" data-i18n="vid.arrad.sub">Sourate Ar-Ra'd · 13:28</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Chaîne YouTube -->
+        <div class="lib-block channel-block">
+          <div class="lib-head">
+            <div>
+              <span class="eyebrow" data-i18n="yt.chanEyebrow">Sur la chaîne</span>
+              <h3 class="lib-title" data-i18n="yt.chanTitle">Aussi sur YouTube</h3>
+            </div>
+            <p class="lib-sub" data-i18n="yt.chanSub">Les autres récits et Shorts publiés sur la chaîne Hikma.</p>
+          </div>
+          <div class="yt-grid">
+            <a class="yt-card" href="https://www.youtube.com/watch?v=HYlzDSZMQN8" target="_blank" rel="noopener">
+              <div class="yt-thumb" style="background-image:url('https://i1.ytimg.com/vi/HYlzDSZMQN8/hqdefault.jpg');background-size:cover;background-position:center;">
+                <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+                <span class="yt-tag">Histoire</span>
               </div>
-              <span>14 septembre 2024</span>
-            </a>
-            <a class="short-card" href="https://www.youtube.com/shorts/yTvh5sss1js" target="_blank" rel="noopener">
-              <div class="short-thumb" style="background-image:url('https://i2.ytimg.com/vi/yTvh5sss1js/hqdefault.jpg');background-size:cover;background-position:center;">
-                <div class="yt-play small"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+              <div class="yt-meta">
+                <h4>Histoires de Proverbes : Ruses, Vengeances et Paroles Éternelles</h4>
+                <p data-i18n="yt.v1d">Découvrez l'origine fascinante de plusieurs proverbes arabes.</p>
               </div>
-              <span>13 septembre 2024</span>
             </a>
+            <a class="yt-card" href="https://www.youtube.com/watch?v=KuZqFIQKyZ8" target="_blank" rel="noopener">
+              <div class="yt-thumb thumb-2" style="background-image:url('https://i4.ytimg.com/vi/KuZqFIQKyZ8/hqdefault.jpg');background-size:cover;background-position:center;">
+                <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+                <span class="yt-tag">Chronique</span>
+              </div>
+              <div class="yt-meta">
+                <h4>The Chronicle of Tabari: From Solomon's Magic to the Fall of Empires</h4>
+                <p data-i18n="yt.v2d">De Salomon à la chute des empires sassanides.</p>
+              </div>
+            </a>
+            <a class="yt-card" href="https://www.youtube.com/watch?v=6jwrnQIm0vI" target="_blank" rel="noopener">
+              <div class="yt-thumb thumb-3" style="background-image:url('https://i3.ytimg.com/vi/6jwrnQIm0vI/hqdefault.jpg');background-size:cover;background-position:center;">
+                <div class="yt-play"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+                <span class="yt-tag">Prophète</span>
+              </div>
+              <div class="yt-meta">
+                <h4>Serie TAKWAA : le Prophète NOUH (PSL)</h4>
+                <p data-i18n="yt.v3d">L'histoire du prophète Noé et le Déluge.</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="shorts-row">
+            <h3 class="shorts-title" data-i18n="yt.shorts">Shorts</h3>
+            <div class="shorts-grid">
+              <a class="short-card" href="https://www.youtube.com/shorts/qXpOFTuk8u0" target="_blank" rel="noopener">
+                <div class="short-thumb" style="background-image:url('https://i2.ytimg.com/vi/qXpOFTuk8u0/hqdefault.jpg');background-size:cover;background-position:center;">
+                  <div class="yt-play small"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+                </div>
+                <span>14 septembre 2024</span>
+              </a>
+              <a class="short-card" href="https://www.youtube.com/shorts/yTvh5sss1js" target="_blank" rel="noopener">
+                <div class="short-thumb" style="background-image:url('https://i2.ytimg.com/vi/yTvh5sss1js/hqdefault.jpg');background-size:cover;background-position:center;">
+                  <div class="yt-play small"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+                </div>
+                <span>13 septembre 2024</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -494,6 +584,23 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- LECTEUR VIDÉO (MODALE) -->
+  <div class="video-modal" id="videoModal" hidden>
+    <div class="video-modal-backdrop" data-close-modal></div>
+    <div class="video-modal-panel" id="videoModalPanel" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+      <button type="button" class="video-modal-close" id="videoModalClose" data-close-modal aria-label="Fermer la vidéo" data-i18n-aria="modal.close">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="video-modal-player">
+        <video id="videoPlayer" controls playsinline preload="none"></video>
+      </div>
+      <div class="video-modal-info">
+        <h3 id="videoModalTitle"></h3>
+        <p id="videoModalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=20261220"></script>
 </body>
 </html>
