@@ -18,6 +18,7 @@ const translations = {
     "hero.chip2": "Histoire",
     "hero.chip3": "Savoir",
     "hero.scroll": "Défiler",
+    "hero.scrollAria": "Défiler vers le bas",
     "about.eyebrow": "À propos",
     "about.title": "Hikma, c'est quoi ?",
     "about.p1": "Fan du numérique, du développement web et des applications technologiques, je suis convaincu que le monde ira de mieux en mieux avec le développement du savoir et de son intégration dans l'épanouissement de l'être.",
@@ -99,7 +100,7 @@ const translations = {
     "contact.fbsoon": "Bientôt disponible",
     "footer.rights": "Tous droits réservés.",
     "footer.top": "Retour en haut",
-    "form.success": "Merci ! Votre message a été envoyé.",
+    "form.success": "Votre application de messagerie va s'ouvrir. Si rien ne s'ouvre, écrivez directement à kiemamahama@gmail.com.",
     "form.error": "Veuillez remplir correctement tous les champs.",
   },
   en: {
@@ -121,6 +122,7 @@ const translations = {
     "hero.chip2": "History",
     "hero.chip3": "Knowledge",
     "hero.scroll": "Scroll",
+    "hero.scrollAria": "Scroll down",
     "about.eyebrow": "About",
     "about.title": "What is Hikma?",
     "about.p1": "A fan of digital, web development and technological applications, I believe the world will keep getting better through the growth of knowledge and its integration into personal fulfillment.",
@@ -202,7 +204,7 @@ const translations = {
     "contact.fbsoon": "Coming soon",
     "footer.rights": "All rights reserved.",
     "footer.top": "Back to top",
-    "form.success": "Thanks! Your message has been sent.",
+    "form.success": "Your email app will now open. If it doesn't, write directly to kiemamahama@gmail.com.",
     "form.error": "Please fill in all fields correctly.",
   }
 };
@@ -356,6 +358,9 @@ document.addEventListener('DOMContentLoaded', () => {
         note.style.color = '#f87171';
         return;
       }
+      const subject = encodeURIComponent('Message de ' + name + ' — Site Hikma');
+      const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
+      window.location.href = 'mailto:kiemamahama@gmail.com?subject=' + subject + '&body=' + body;
       note.textContent = translations[currentLang]['form.success'];
       note.hidden = false;
       note.style.color = 'var(--accent-2)';
