@@ -85,9 +85,6 @@ img { max-width: 100%; display: block; }
   object-fit: contain; background: rgba(212,175,55,0.08); box-shadow: var(--glow);
   border: 1px solid var(--border-strong);
 }
-.avatar-logo {
-  width: 78%; height: 78%; object-fit: contain; border-radius: 16px;
-}
 .nav-links { display: flex; gap: 28px; }
 .nav-links a { color: var(--text-muted); font-size: 0.95rem; transition: color .2s; }
 .nav-links a:hover { color: var(--text); }
@@ -165,49 +162,22 @@ img { max-width: 100%; display: block; }
 }
 .stat-label { color: var(--text-dim); font-size: 0.85rem; }
 
-/* Avatar card */
+/* Hero : livre ouvert, flamme et arche */
 .hero-visual { display: flex; justify-content: center; }
-.avatar-card {
-  position: relative; width: 340px; height: 400px;
+.hero-arch { margin: 0; width: min(380px, 80vw); filter: drop-shadow(0 30px 60px rgba(212,175,55,0.12)); }
+.hero-arch svg { display: block; width: 100%; height: auto; overflow: visible; }
+.hero-arch .calligraphy { font-family: 'Aref Ruqaa', 'Amiri', 'Traditional Arabic', serif; font-weight: 700; }
+.hero-arch .flame { transform-box: fill-box; transform-origin: 50% 100%; animation: flameFlicker 3.2s ease-in-out infinite; }
+.hero-arch .calligraphy { animation: inkLight 2.2s ease-out .4s both; }
+@media (max-width: 900px) { .hero-arch { width: min(280px, 70vw); } }
+@keyframes flameFlicker {
+  0%, 100% { transform: scale(1, 1) rotate(0deg); }
+  30% { transform: scale(0.97, 1.05) rotate(-1.4deg); }
+  62% { transform: scale(1.02, 0.97) rotate(1.2deg); }
 }
-.avatar-glow {
-  position: absolute; inset: -20px;
-  background: radial-gradient(circle at 50% 50%, rgba(212,175,55,0.28), transparent 70%);
-  filter: blur(20px);
-}
-.avatar-ring {
-  position: absolute; inset: 0; border-radius: 28px;
-  border: 1px solid var(--border-strong);
-  background: linear-gradient(135deg, rgba(212,175,55,0.14), rgba(212,175,55,0.05));
-  backdrop-filter: blur(10px);
-}
-.avatar-img {
-  position: absolute; inset: 16px; border-radius: 20px;
-  background: linear-gradient(135deg, #152043, #0d1530);
-  display: grid; place-items: center;
-  overflow: hidden;
-}
-.avatar-initial {
-  font-family: var(--font-display); font-size: 8rem; font-weight: 700;
-  background: var(--gradient); -webkit-background-clip: text; background-clip: text; color: transparent;
-  opacity: 0.9;
-}
-.floating-chip {
-  position: absolute; z-index: 2;
-  display: flex; align-items: center; gap: 8px;
-  padding: 10px 14px; border-radius: 999px;
-  background: rgba(11,19,43,0.85); backdrop-filter: blur(12px);
-  border: 1px solid var(--border-strong);
-  font-size: 0.85rem; font-weight: 500;
-  animation: chipFloat 6s ease-in-out infinite;
-}
-.chip-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
-.chip-1 { top: 20px; right: -30px; }
-.chip-2 { bottom: 60px; left: -40px; animation-delay: -2s; }
-.chip-3 { top: 50%; right: -50px; animation-delay: -4s; }
-@keyframes chipFloat {
-  0%,100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
+@keyframes inkLight { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-arch .flame, .hero-arch .calligraphy { animation: none; }
 }
 
 .scroll-hint {
@@ -503,7 +473,7 @@ body.modal-open { overflow: hidden; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
-  .orb, .floating-chip, .scroll-hint { animation: none; }
+  .orb, .scroll-hint { animation: none; }
   .video-modal-panel { animation: none; }
 }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
@@ -512,7 +482,6 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 900px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero-visual { order: -1; }
-  .avatar-card { width: 280px; height: 320px; }
   .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .courses-grid, .yt-grid, .pub-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
@@ -529,8 +498,6 @@ body.modal-open { overflow: hidden; }
 }
 @media (max-width: 600px) {
   .hero { padding: 60px 0 40px; min-height: auto; }
-  .chip-1, .chip-2, .chip-3 { font-size: 0.75rem; padding: 6px 10px; }
-  .chip-3 { right: -20px; }
   .about-cards { grid-template-columns: 1fr; }
   .lib-block + .lib-block { margin-top: 48px; }
   .lib-title { font-size: 1.35rem; }

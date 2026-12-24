@@ -9,11 +9,12 @@
   <meta name="author" content="KIEMA" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://elkobilas.github.io/numerikal-site/" />
-  <link rel="icon" href="assets/hikma-lamp.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/hikma-book.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261224b" />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&text=%D8%AD%D9%83%D9%85%D8%A9&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261224c" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Hikma — Histoire, savoir & sagesse" />
@@ -78,7 +79,7 @@
   <header class="nav">
     <div class="container nav-inner">
       <a href="#hero" class="logo">
-        <img class="logo-img" src="assets/hikma-lamp.svg" alt="" />
+        <img class="logo-img" src="assets/hikma-book.svg" alt="" />
         <span class="logo-text">Hikma</span>
       </a>
       <nav class="nav-links">
@@ -135,22 +136,73 @@
           </div>
         </div>
         <div class="hero-visual">
-          <div class="avatar-card">
-            <div class="avatar-glow"></div>
-            <div class="avatar-ring"></div>
-            <div class="avatar-img" role="img" aria-label="Logo Hikma">
-              <img src="assets/hikma-logo.svg" alt="" class="avatar-logo" />
-            </div>
-            <div class="floating-chip chip-1">
-              <span class="chip-dot"></span> <span data-i18n="hero.chip1">Numérique</span>
-            </div>
-            <div class="floating-chip chip-2">
-              <span class="chip-dot"></span> <span data-i18n="hero.chip2">Histoire</span>
-            </div>
-            <div class="floating-chip chip-3">
-              <span class="chip-dot"></span> <span data-i18n="hero.chip3">Savoir</span>
-            </div>
-          </div>
+          <figure class="hero-arch" role="img" aria-label="Un livre ouvert dont s'élève une flamme, sous le mot Hikma en calligraphie arabe, dans une arche">
+            <svg viewBox="0 0 400 520" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="archFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#14204a"/>
+                  <stop offset="100%" stop-color="#070D1F"/>
+                </linearGradient>
+                <radialGradient id="lampGlow" cx="200" cy="336" r="250" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F0D98C" stop-opacity="0.5"/>
+                  <stop offset="45%" stop-color="#D4AF37" stop-opacity="0.15"/>
+                  <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="page" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#F5F1E8"/>
+                  <stop offset="100%" stop-color="#E6D7A4"/>
+                </linearGradient>
+                <radialGradient id="inkLit" cx="200" cy="336" r="240" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F7E7A9"/>
+                  <stop offset="55%" stop-color="#D4AF37"/>
+                  <stop offset="100%" stop-color="#8A6B22"/>
+                </radialGradient>
+                <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#F0D98C"/>
+                  <stop offset="100%" stop-color="#A67C2E"/>
+                </linearGradient>
+                <clipPath id="archClip">
+                  <path d="M36 500V236C36 140 112 66 200 22C288 66 364 140 364 236V500Z"/>
+                </clipPath>
+              </defs>
+
+              <path d="M36 500V236C36 140 112 66 200 22C288 66 364 140 364 236V500Z" fill="url(#archFill)"/>
+              <rect x="0" y="0" width="400" height="520" fill="url(#lampGlow)" clip-path="url(#archClip)"/>
+              <path d="M36 500V236C36 140 112 66 200 22C288 66 364 140 364 236V500Z" fill="none" stroke="#D4AF37" stroke-width="1.6"/>
+              <path d="M54 500V240C54 152 122 86 200 48C278 86 346 152 346 240V500" fill="none" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1"/>
+
+              <g transform="translate(0,36)"><text class="calligraphy" x="200" y="186" text-anchor="middle" font-size="104" fill="url(#inkLit)" direction="rtl" lang="ar">حكمة</text>
+
+              <g stroke="#D4AF37" stroke-opacity="0.55">
+                <path d="M118 212H182M218 212H282" stroke-width="1"/>
+              </g>
+              <path d="M200 205L206 212L200 219L194 212Z" fill="#D4AF37"/>
+
+              <g transform="translate(0,150)"><g class="flame">
+                <path d="M201 100C203 122 219 136 218 160C217 176 209 186 200 186C191 186 183 176 182 160C181 148 187 140 192 132C193 140 197 144 199 144C201 130 199 114 201 100Z" fill="url(#brass)"/>
+                <path d="M200 148C203 158 209 164 208 173C207 179 204 182 200 182C196 182 193 179 192 173C191 166 196 162 198 156C199 160 200 160 200 160C201 156 200 152 200 148Z" fill="#FFF6D6"/>
+              </g></g>
+
+              <g class="book">
+                <path d="M68 334V414C126 404 176 410 200 430C224 410 274 404 332 414V334Z" fill="#A67C2E"/>
+                <path d="M200 340C176 324 130 318 78 328V404C130 394 176 400 200 420Z" fill="url(#page)"/>
+                <path d="M200 340C224 324 270 318 322 328V404C270 394 224 400 200 420Z" fill="url(#page)"/>
+                <path d="M200 340V420" stroke="#A67C2E" stroke-width="2"/>
+                <g fill="none" stroke="#A67C2E" stroke-opacity="0.45" stroke-width="1.2" stroke-linecap="round">
+                  <path d="M94 344C132 336 168 340 188 354"/>
+                  <path d="M94 359C132 351 168 355 188 369"/>
+                  <path d="M94 374C132 366 168 370 188 384"/>
+                  <path d="M94 389C132 381 168 385 188 399"/>
+                  <path d="M306 344C268 336 232 340 212 354"/>
+                  <path d="M306 359C268 351 232 355 212 369"/>
+                  <path d="M306 374C268 366 232 370 212 384"/>
+                  <path d="M306 389C268 381 232 385 212 399"/>
+                </g>
+                <path d="M78 328C130 318 176 324 200 340C224 324 270 318 322 328" fill="none" stroke="#FFF6D6" stroke-width="1.6"/>
+              </g>
+              </g>
+            </svg>
+          </figure>
         </div>
       </div>
       <a href="#about" class="scroll-hint" aria-label="Défiler vers le bas" data-i18n-aria="hero.scrollAria">
@@ -518,7 +570,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261224b"></script>
+  <script src="script.js?v=20261224c"></script>
   <script data-goatcounter="https://hikma.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
