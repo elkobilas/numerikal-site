@@ -12,7 +12,6 @@ const translations = {
     "hero.cta1": "S'abonner sur YouTube",
     "hero.cta2": "Voir les vidéos",
     "hero.stat1": "Vidéos",
-    "hero.stat2": "Shorts",
     "hero.stat3": "Depuis",
     "hero.chip1": "Numérique",
     "hero.chip2": "Histoire",
@@ -56,31 +55,19 @@ const translations = {
     "yt.v1d": "Découvrez l'origine fascinante de plusieurs proverbes arabes.",
     "yt.v2d": "De Salomon à la chute des empires sassanides.",
     "yt.v3d": "L'histoire du prophète Noé et le Déluge.",
-    "yt.shorts": "Shorts",
     "yt.subscribe": "S'abonner à la chaîne",
     "yt.libEyebrow": "Bibliothèque",
     "yt.libTitle": "À regarder sur le site",
     "yt.libSub": "Documentaires et méditations à voir directement ici, sans quitter la page.",
-    "yt.shortEyebrow": "Formats courts",
-    "yt.shortTitle": "Récits en un verset",
-    "yt.shortSub": "Deux histoires et versets à découvrir en moins d'une minute.",
     "yt.chanEyebrow": "Sur la chaîne",
     "yt.chanTitle": "Aussi sur YouTube",
-    "yt.chanSub": "Les autres récits et Shorts publiés sur la chaîne Hikma.",
+    "yt.chanSub": "Les autres récits publiés sur la chaîne Hikma.",
     "vid.existes.tag": "Foi & Méditation",
     "vid.existes.title": "Avant même que tu existes, Allah savait pourquoi",
     "vid.existes.desc": "Un hadith qudsi bouleversant : avant ta naissance, Allah savait déjà tout de toi. Une méditation en images sur Sa science infinie et Sa miséricorde.",
     "vid.nahl.tag": "Coran & Science",
     "vid.nahl.title": "Sourate An-Nahl : ce que la science a mis 1400 ans à découvrir",
     "vid.nahl.desc": "L'abeille, le miel, les couleurs variées et les chemins de ton Seigneur : un voyage fascinant dans la Sourate An-Nahl (16:68-69), éclairé par les découvertes scientifiques.",
-    "vid.ashsharh.tag": "Coran",
-    "vid.ashsharh.title": "Et si la facilité était déjà là ?",
-    "vid.ashsharh.sub": "Sourate Ash-Sharh · 94:5-6",
-    "vid.ashsharh.desc": "« À côté de la difficulté est, certes, une facilité. » Une invitation à reconnaître la promesse d'Allah au cœur même de l'épreuve (Sourate Ash-Sharh, 94:5-6).",
-    "vid.arrad.tag": "Coran",
-    "vid.arrad.title": "Et si le cœur trouvait le repos ?",
-    "vid.arrad.sub": "Sourate Ar-Ra'd · 13:28",
-    "vid.arrad.desc": "« N'est-ce point par l'évocation d'Allah que les cœurs se tranquillisent ? » Un verset, une promesse, une respiration (Sourate Ar-Ra'd, 13:28).",
     "modal.close": "Fermer la vidéo",
     "pub.eyebrow": "Dernières publications",
     "pub.title": "Actualités & Méditations",
@@ -116,7 +103,6 @@ const translations = {
     "hero.cta1": "Subscribe on YouTube",
     "hero.cta2": "Watch videos",
     "hero.stat1": "Videos",
-    "hero.stat2": "Shorts",
     "hero.stat3": "Since",
     "hero.chip1": "Digital",
     "hero.chip2": "History",
@@ -160,31 +146,19 @@ const translations = {
     "yt.v1d": "Discover the fascinating origin of several Arabic proverbs.",
     "yt.v2d": "From Solomon to the fall of the Sassanid empires.",
     "yt.v3d": "The story of the prophet Noah and the Flood.",
-    "yt.shorts": "Shorts",
     "yt.subscribe": "Subscribe to the channel",
     "yt.libEyebrow": "Library",
     "yt.libTitle": "Watch on the site",
     "yt.libSub": "Documentaries and meditations to watch right here, without leaving the page.",
-    "yt.shortEyebrow": "Short formats",
-    "yt.shortTitle": "Stories in a single verse",
-    "yt.shortSub": "Two stories and verses to discover in under a minute.",
     "yt.chanEyebrow": "On the channel",
     "yt.chanTitle": "Also on YouTube",
-    "yt.chanSub": "More stories and Shorts published on the Hikma channel.",
+    "yt.chanSub": "More stories published on the Hikma channel.",
     "vid.existes.tag": "Faith & Meditation",
     "vid.existes.title": "Before you even existed, Allah knew why",
     "vid.existes.desc": "A moving hadith qudsi: before you were born, Allah already knew everything about you. A visual meditation on His infinite knowledge and His mercy.",
     "vid.nahl.tag": "Quran & Science",
     "vid.nahl.title": "Surah An-Nahl: what science took 1,400 years to discover",
     "vid.nahl.desc": "The bee, honey, varied colours and the paths of your Lord: a fascinating journey through Surah An-Nahl (16:68-69), illuminated by scientific discoveries.",
-    "vid.ashsharh.tag": "Quran",
-    "vid.ashsharh.title": "What if ease was already there?",
-    "vid.ashsharh.sub": "Surah Ash-Sharh · 94:5-6",
-    "vid.ashsharh.desc": "\"Indeed, with hardship comes ease.\" An invitation to recognise Allah's promise at the very heart of the trial (Surah Ash-Sharh, 94:5-6).",
-    "vid.arrad.tag": "Quran",
-    "vid.arrad.title": "What if the heart found rest?",
-    "vid.arrad.sub": "Surah Ar-Ra'd · 13:28",
-    "vid.arrad.desc": "\"Surely in the remembrance of Allah do hearts find rest.\" A verse, a promise, a breath (Surah Ar-Ra'd, 13:28).",
     "modal.close": "Close video",
     "pub.eyebrow": "Latest publications",
     "pub.title": "News & Meditations",
@@ -250,7 +224,7 @@ document.addEventListener('DOMContentLoaded', () => {
     mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
   }
 
-  const revealEls = document.querySelectorAll('.section, .hero-copy, .hero-visual, .course-card, .yt-card, .info-card, .contact-item, .short-card, .video-card, .episode-card');
+  const revealEls = document.querySelectorAll('.section, .hero-copy, .hero-visual, .course-card, .yt-card, .info-card, .contact-item, .video-card');
   revealEls.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver((entries) => {
     entries.forEach(e => {
@@ -275,8 +249,6 @@ document.addEventListener('DOMContentLoaded', () => {
       const src = card.getAttribute('data-video');
       if (!src) return;
       lastVideoTrigger = card;
-      const isPortrait = card.getAttribute('data-format') === 'portrait';
-      videoModalPanel.classList.toggle('portrait', isPortrait);
       const titleKey = card.getAttribute('data-title-key');
       const descKey = card.getAttribute('data-desc-key');
       if (titleKey) {
@@ -315,7 +287,7 @@ document.addEventListener('DOMContentLoaded', () => {
       lastVideoTrigger = null;
     };
 
-    document.querySelectorAll('.video-card, .episode-card').forEach(card => {
+    document.querySelectorAll('.video-card').forEach(card => {
       card.addEventListener('click', () => openVideoModal(card));
     });
     videoModal.querySelectorAll('[data-close-modal]').forEach(el => {
